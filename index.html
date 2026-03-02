@@ -11,15 +11,27 @@
 
 <body>
     <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
         #map {
-            height: 500px;
-            width: 100%;
+            width: 100vw;
+            height: 90vh;
+            position: fixed;
+            left: 0;
+            justify-content: center;
+            align-items: center;
         }
     </style>
-    <h2>Ubicación en tiempo real: Wilder Chura Condori</h2>
+    <div class="flotante">
+        <h2>Ubicación en tiempo real: Wilder Chura Condori</h2>
+        <div id="datos"></div>
+    </div>
+    <div id="map">
 
-    <div id="datos"></div>
-    <div id="map"></div>
+    </div>
     <script type="module" src="mapBoxApp.js"></script>
 </body>
 
